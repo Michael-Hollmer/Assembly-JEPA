@@ -22,7 +22,7 @@ $$d = 1 - \cos\!\big(p(e(\mathbf{x}_t), \mathbf{a}_t),\, e(\mathbf{x}_{t+1})\big
 
 Valid assembly transitions yield predicted representations that closely match the observed post-action representation, whereas missing steps (*wrong state*) or mismatched operations (*wrong action*) produce high prediction error—without requiring explicit negative or defect examples during training.
 
-### Key Architectural Contributions
+### Contributions
 
 Starting from [LeWorldModel](https://arxiv.org/abs/2603.19312), Assembly-JEPA introduces four targeted adaptations for fine-grained spatial verification:
 
@@ -86,9 +86,9 @@ pip install -r requirements.txt
 
 > Downloading and extracting the respective dataset (**Control Cabinets** or **Modified CLEVR-Change**) is required before running `train.py`, `baseline.py`, or `evaluate.py`.
 
-* **Control Cabinets Dataset** *(10 control cabinets, 7 assembly actions, 163 positions, 16,300 $512 \times 512$ image pairs)*: **[Download Dataset](<ControlCabinetsDownload>)**
-* **Modified CLEVR-Change Dataset** *(fixed-camera rendering, 12 actions, 20,000 image pairs)*: **[Download Dataset](<CleverChangeDownload>)**
-* **Pretrained Checkpoints** *(`Assembly-JEPA` & `LeWorldModel` baseline `.pt` weights)*: **[Download Checkpoints](<CheckpointsDownload>)**
+* **Control Cabinets Dataset** *(10 control cabinets, 7 assembly actions, 163 positions, 16,300 $512 \times 512$ image pairs)*: **[Download Dataset](<https://zenodo.org/records/24936413>)**
+* **Modified CLEVR-Change Dataset** *(fixed-camera rendering, 12 actions, 20,000 image pairs)*: **[Download Dataset](<https://zenodo.org/records/24936413>)**
+* **Pretrained Checkpoints** *(`Assembly-JEPA` & `LeWorldModel` baseline `.pt` weights)*: **[Download Checkpoints](<https://zenodo.org/records/24936413>)**
 
 ### Expected Directory Layouts
 
