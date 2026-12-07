@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model checkpoints & evaluation plots
+*.pt
+*.pth
+eval_curves_*.png
+
+# Datasets
+datasets/
+*.zip
+*.tar.gz
+
+# IDEs, local notes & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+todo.txt
